@@ -1,16 +1,30 @@
-# Thomas Cantuti
+<a href="https://thomascantuti.up.railway.app"><img src="./assets/banner.svg" alt="Thomas Cantuti. AI Engineer. Building agentic AI systems" width="100%"></a>
 
-<img align="right" alt="coding" width="350" src="https://www.isical.ac.in/~tihisi/Advt/WMLDS/images/deepLearning.gif">
+I build LLM and multi-agent systems, and the evals and harnesses that keep them reliable in production.
 
-AI Engineer informed on everything is happening around the world in AI.
-I'm always looking for new challenges and opportunities to learn and grow.
+- AI Engineer at [Xentup](https://www.xentup.it)
+- M.S. in Artificial Intelligence at Politecnico di Milano
 
-[![My Skills](https://skillicons.dev/icons?i=python,react,aws)](https://skillicons.dev)
+<details>
+<summary><b>Hackathons</b> · 13 in 2026, 3 podiums</summary>
+<br>
 
-<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-f4ce34?style=for-the-badge&logo=codecrafters&logoColor=black)](site) -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-cantuti-6abb84250)
-[![Gmail](https://img.shields.io/badge/Gmail-F51115?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thomas.cantuti@gmail.com)
+| | Hackathon | Project | |
+|:-:|---|---|:-:|
+| 🥈 | Milano Agentic City 2027 | Five cooperating agents live for 20 hours in a simulated city, out of 30+ teams | [repo](https://github.com/pacoz03/mach) |
+| | Learning Reimagined · Albert School | Self-learning knowledge base for teachers, classes and students | [repo](https://github.com/ThomasCantuti/AlbertSchool-Hackathon) |
+| 🥈 | GRAIL Self-Improving Agents · LA | Patch Oracle: forecasts Dota 2 patch shifts, keeps a playbook edit only if it beats a bootstrap gate | [repo](https://github.com/GRAIL-innovationai/grail-hackathon/tree/main/submissions/la-tech-week-isi-2026/patch-oracle) |
+| 🥉 | Everesteer · SF | LightGBM models in a real-money ML tournament, staked by an agent | |
+| | MongoDB · SF | Kintsugi: turns each agent failure into a gated, revocable lesson | [repo](https://github.com/ThomasCantuti/kintsugi) |
+| | Openbase · LA | BeatRunner: any song becomes a runner level | |
+| | Party Multiplayer · SF | Wearable: vision-AI wardrobe ranking outfits by occasion and weather | [live](https://wearable.up.railway.app) |
+| | Supabase · SF | Suparade: Gemini watches live streams and tips streamers for brand moments | [repo](https://github.com/suparade/suparade-app) |
+| | Cresta · SF | Support voice agent that remembers returning callers | |
+| | Vizard.ai × Qwen · SF | Vertical video ad from a short brief, cut on the beat | |
+| | Musixmatch Musicathon | Catalyst: multi-agent daily top 20 tracks to push | |
+| | Cursor · Milan | Company-brain agent on hybrid RAG, 22nd of 100 | |
+| | ElevenLabs · Milan | Voice agent on LiveKit for airline support | |
 
-<summary><h2>Github Stats</h2></summary>
+</details>
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/ThomasCantuti?cardType=level&theme=ayu-mirage&preferLogin=true)](https://git.io/awesome-stats-card)
+[Site](https://thomascantuti.up.railway.app) · [LinkedIn](https://www.linkedin.com/in/thomas-cantuti-6abb84250) · [Email](mailto:thomas.cantuti@gmail.com)
